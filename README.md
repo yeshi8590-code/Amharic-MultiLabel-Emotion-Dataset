@@ -12,7 +12,7 @@ Dataset Structure
 •	Label encoding: 1 = emotion present, 0 = emotion absent
 Usage
 This dataset is useful for training and evaluating machine learning models for emotion detection and natural language understanding specific to the Amharic language. Researchers and practitioners can utilize it for tasks like sentiment analysis, social media monitoring, and psychological studies.
-License
-[Specify the license type under which you are sharing the dataset, e.g., CC BY 4.0]
+Licensed by
+ CC BY 4.0
 Contact
 For any questions or collaboration opportunities, contact Yeshimebet Bayu at yeshi8590@gmail.com/ yeshimebet_baye@dmu.edu.et
